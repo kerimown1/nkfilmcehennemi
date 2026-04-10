@@ -1,0 +1,115 @@
+body {
+    font-family: 'Electrolize', sans-serif;
+}
+
+/* BÜTÜN linklər üçün */
+a {
+    text-decoration: none; /* alt xət işarəsi İTSİN */
+    color: #333;           /* istəsən dəyiş */
+}
+
+/* hover olanda da xətt çıxmasın */
+a:hover {
+    text-decoration: none;
+    color: red; /* istəyə görə */
+    
+}
+
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+
+
+
+    font-size: 22px;      /* yazılar böyüdü */
+    margin: 10px 0;       /* yazılar arası məsafə */
+    line-height: 1.5;     /* oxunaqlılıq artsın */
+
+
+
+}
+
+/* NK Film hissəsi – TAM QIRMIZI */
+.header {
+    width: 100%;
+    background-color: red;
+    color: white;
+    text-align: center;
+    font-size: 26px;
+    font-weight: bold;
+    padding: 15px 0;
+
+
+    font-size: 22px;      /* yazılar böyüdü */
+    margin: 10px 0;       /* yazılar arası məsafə */
+    line-height: 1.5;     /* oxunaqlılıq artsın */
+
+
+
+}
+
+/* Ümumi kontent */
+.content {
+    width: 80%;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column; /* ALT-ALTA OLMASI ÜÇÜN */
+    margin-bottom: 20px;
+}
+
+/* Yazılar SOLDA */
+.section {
+    display: flex;
+    flex-direction: column; /* ALT-ALTA OLMASI ÜÇÜN */
+    margin-bottom: 20px;
+    
+}
+
+.item {
+   font-size: 22px;      /* yazılar böyüdü */
+    margin: 10px 0;       /* yazılar arası məsafə */
+    line-height: 1.5;     /* oxunaqlılıq artsın */
+    
+
+    
+}
+
+/* Başlıqlar ORTADA */
+.section-title {
+    font-size: 30px;
+    font-weight: bold;
+    margin: 15px 0 10px;
+    color: #555;
+    text-align: center;
+ 
+    display: flex;
+    flex-direction: column; /* ALT-ALTA OLMASI ÜÇÜN */
+    margin-bottom: 20px;
+
+
+}
+
+.header {
+    width: 100%;
+    background-color: red;
+    text-align: center;
+    padding: 10px 0;
+}
+
+.header a {
+    text-decoration: none; /* alt xət olmasın */
+}
+
+.logo {
+    height: 60px;
+    cursor: pointer; /* üzərinə gələndə klik hissi */
+}
+
+
+
+
